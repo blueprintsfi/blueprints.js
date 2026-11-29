@@ -24,7 +24,6 @@ export { default as MultisigOracle } from "./oracles/MultisigOracle.js";
 export { default as Oracle } from "./oracles/Oracle.js";
 export { default as UnsupportedOracle } from "./oracles/UnsupportedOracle.js";
 
-export { decompose } from "./decompose.js";
 export { Bytes, HashedBytes, MapBytes, RawBytes, StringBytes } from "./bytes.js";
 export {
     astToString,

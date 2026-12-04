@@ -17,7 +17,7 @@ by building an interface.
 
 - **Security improvement.** Blueprints are extremely simple and concise and
   create the right abstractions – so much that mistakes are difficult to make.
-  Builers and users don't have to risk using novel smart contracts.
+  Builders and users don't have to risk using novel smart contracts.
 - **Future-proofing the product.** The primitives are so generalized that
   additional features are often readily implementable without the need to
   migrate to a new set of underlying instruments and while utilizing liquidity
